@@ -1,6 +1,6 @@
 export const siteLinks = {
   domain: "https://www.antheon.co.uk",
-  email: "hello@antheon.co.uk",
+  email: "jack@antheon.co.uk",
   linkedin: "",
 };
 
@@ -59,9 +59,9 @@ export const ventures = [
 ];
 
 export const navigation = [
-  { label: "About", href: "#about" },
+  { label: "Work", href: "/work" },
+  { label: "Services", href: "/services" },
   { label: "Ventures", href: "#ventures" },
-  { label: "Digital", href: "#digital" },
-  { label: "Web Design", href: "/web-design" },
+  { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
 ];

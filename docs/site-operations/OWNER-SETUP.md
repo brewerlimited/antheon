@@ -6,7 +6,7 @@ This guide is for Anthēon's own website. The older [SEO platform guide](../seo-
 
 ## 1. Confirm the operational owner and working enquiry destination
 
-**Owner action:** confirm who reviews enquiries, which mailbox receives `hello@antheon.co.uk`, and who controls Vercel, the registrar and DNS. Send and receive a real test message using an independent mailbox, then record the outcome privately.
+**Owner action:** confirm who reviews enquiries, which mailbox receives `jack@antheon.co.uk`, and who controls Vercel, the registrar and DNS. Send and receive a real test message using an independent mailbox, then record the outcome privately.
 
 The address is already displayed on the site, but 6 October public and authoritative checks returned no apex MX/TXT records. This is a configuration check to resolve, not proof that a particular mailbox has failed. Vercel hosting does not itself supply email. If setup is needed, choose an email provider and obtain its exact domain-specific records. Follow the [record-by-record DNS process](OPERATIONS-PLAYBOOK.md#domain-and-email-change-control); do not change nameservers or remove existing records. See [Vercel's domain/email guidance](https://vercel.com/docs/domains/working-with-domains).
 

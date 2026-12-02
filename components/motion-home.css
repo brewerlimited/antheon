@@ -14,3 +14,6 @@
 @media(prefers-reduced-motion:no-preference){.motion-home[data-native-scroll] .motion-progress{animation:page-scroll-progress auto linear both;animation-timeline:scroll(root block)}}
 @media(max-width:800px){.service-track,.motion-work-card{will-change:auto}}
 @media(scripting:none){.intro-word{opacity:1}.motion-reveal{opacity:1;transform:none}.motion-services{height:auto}.services-stage{position:relative;height:auto;min-height:0;padding:60px 0}.services-top{position:relative;inset:auto;padding:0 8.5%;margin-bottom:25px}.service-track{display:block;width:100%;height:auto;transform:none}.service-panel{width:100%;padding:50px 8.5%;gap:6%;pointer-events:auto}.service-panel[inert]{interactivity:auto}.services-bottom{display:none}.motion-work-card{position:relative;top:auto;transform:none}}
+
+/* Direct routes to the Work and Services pages beside the primary action. */
+.header-links{display:flex;gap:28px}.header-links a{position:relative;font-size:14px;color:#c9cfdf;padding:12px 0;transition:color .2s}.header-links a:after{content:"";position:absolute;left:0;right:0;bottom:6px;height:1px;background:var(--ice);transform:scaleX(0);transform-origin:left;transition:transform .3s}.header-links a:hover{color:#fff}.header-links a:hover:after{transform:scaleX(1)}@media(max-width:800px){.header-links{display:none}}

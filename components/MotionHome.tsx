@@ -146,11 +146,11 @@ export function MotionHome() {
     <header className="motion-header">
       <a href="#top" className="motion-brand" aria-label="Anthēon Group home">anthēon<small>GROUP</small></a>
       <span className="header-note">Independent thinking.<br />Extraordinary possibilities.</span>
-      <div className="header-actions"><a href="#contact" className="motion-pill">Let’s talk <i aria-hidden="true" /></a><button ref={menuButton} type="button" className="motion-menu-button" aria-haspopup="dialog" aria-expanded={menuOpen} aria-controls="motion-menu" aria-label="Open navigation" onClick={() => { menuRef.current?.showModal(); setMenuOpen(true); }}><span /><span /></button></div>
+      <div className="header-actions"><nav className="header-links" aria-label="Primary"><a href="/work">Work</a><a href="/services">Services</a></nav><a href="#contact" className="motion-pill">Let’s talk <i aria-hidden="true" /></a><button ref={menuButton} type="button" className="motion-menu-button" aria-haspopup="dialog" aria-expanded={menuOpen} aria-controls="motion-menu" aria-label="Open navigation" onClick={() => { menuRef.current?.showModal(); setMenuOpen(true); }}><span /><span /></button></div>
     </header>
     <dialog ref={menuRef} id="motion-menu" className="motion-menu" onCancel={() => setMenuOpen(false)} onClose={() => setMenuOpen(false)} aria-label="Site navigation">
       <div className="menu-top"><span className="motion-brand">anthēon</span><button onClick={closeMenu} aria-label="Close navigation">Close <span aria-hidden="true"><VectorIcon name="close" /></span></button></div>
-      <nav>{[["The group", "/#about"], ["What we do", "/#digital"], ["Selected work", "/#work"], ["Our ventures", "/#ventures"], ["Get in touch", "/#contact"]].map(([label, href], index) => <a href={href} key={href} onClick={closeMenu}><small>0{index + 1}</small>{label}</a>)}</nav>
+      <nav>{[["Work", "/work"], ["Services", "/services"], ["The group", "/#about"], ["Our ventures", "/#ventures"], ["Get in touch", "/#contact"]].map(([label, href], index) => <a href={href} key={href} onClick={closeMenu}><small>0{index + 1}</small>{label}</a>)}</nav>
       <a className="menu-email" href={`mailto:${siteLinks.email}`}>{siteLinks.email}</a>
     </dialog>
     <aside className="motion-rail" aria-hidden="true"><span>{sectionName}</span><div /><span>SCROLL TO EXPLORE</span></aside>

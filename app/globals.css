@@ -159,7 +159,8 @@ button {
 
 .nav-cta {
   border: 1px solid rgba(112, 149, 255, 0.42);
-  padding: 0.78rem 1rem;
+  border-radius: 100px;
+  padding: 0.78rem 1.25rem;
 }
 
 
@@ -168,6 +169,7 @@ button {
   width: 44px;
   height: 44px;
   border: 1px solid var(--line);
+  border-radius: 50%;
   background: rgba(255, 255, 255, 0.02);
   align-items: center;
   justify-content: center;
