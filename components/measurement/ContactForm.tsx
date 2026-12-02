@@ -39,7 +39,7 @@ export function ContactForm({ initialService = "other" }: { initialService?: Ser
     } catch (failure) { setError(failure instanceof Error && failure.name !== "TimeoutError" ? failure.message : "We could not confirm your enquiry. Please try again, or email us. Retrying the same message will not create a duplicate."); }
     finally { busy.current = false; setPending(false); }
   }
-  if (accepted) return <div className="am-form-success" role="status"><p className="section-label">Enquiry received</p><h2>Thank you for getting in touch.</h2><p>Your message has been saved to Anthēon’s private enquiry inbox for review. You can also reach us at <a href="mailto:hello@antheon.co.uk">hello@antheon.co.uk</a>.</p></div>;
+  if (accepted) return <div className="am-form-success" role="status"><p className="section-label">Enquiry received</p><h2>Thank you for getting in touch.</h2><p>Your message has been saved to Anthēon’s private enquiry inbox for review. You can also reach us at <a href="mailto:jack@antheon.co.uk">jack@antheon.co.uk</a>.</p></div>;
   return <form className="am-contact-form" onSubmit={submit} onFocus={start}>
     <div className="am-form-pair"><label>Your name<input name="name" autoComplete="name" required maxLength={120} /></label><label>Email address<input name="email" type="email" autoComplete="email" required maxLength={254} /></label></div>
     <label>What can we help with?<select name="service" value={service} onChange={event => { const next = event.target.value as Service; setService(next); if (next !== "other" && !quoteStarted.current) { quoteStarted.current = true; track("quote_request_start", next); } }}>{services.map(value => <option key={value} value={value}>{labels[value]}</option>)}</select></label>
@@ -47,6 +47,6 @@ export function ContactForm({ initialService = "other" }: { initialService?: Ser
     <div className="am-honeypot" aria-hidden="true"><label>Leave this field empty<input name="website" autoComplete="off" tabIndex={-1} /></label></div>
     <p className="am-form-note">We use your details to respond to this enquiry. Please avoid sensitive information. <Link href="/privacy">Read our privacy notice</Link>. Optional analytics is a separate choice.</p>
     {error && <p className="am-form-error" role="alert">{error}</p>}
-    <div className="am-form-end"><button className="am-submit" type="submit" disabled={pending}>{pending ? "Sending your enquiry…" : "Send enquiry"}<span aria-hidden="true">↗</span></button><a href="mailto:hello@antheon.co.uk">Prefer email? hello@antheon.co.uk</a></div>
+    <div className="am-form-end"><button className="am-submit" type="submit" disabled={pending}>{pending ? "Sending your enquiry…" : "Send enquiry"}<span aria-hidden="true">↗</span></button><a href="mailto:jack@antheon.co.uk">Prefer email? jack@antheon.co.uk</a></div>
   </form>;
 }

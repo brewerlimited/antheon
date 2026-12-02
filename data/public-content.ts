@@ -20,6 +20,8 @@ export interface ServiceDocument {
 }
 
 export const serviceNavigation = [
+  { label: "Services", href: "/services" },
+  { label: "Work", href: "/work" },
   { label: "Web design", href: "/web-design" },
   { label: "Website redesign", href: "/website-redesign" },
   { label: "SEO", href: "/seo-services" },

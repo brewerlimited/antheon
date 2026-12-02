@@ -11,7 +11,7 @@ const canonicalOrigin = siteLinks.domain;
 const findings = [];
 const pages = new Map();
 const links = [];
-const primary = ['/', ...serviceDocuments.filter(doc => doc.status === 'published').map(doc => doc.path), '/contact', '/privacy'];
+const primary = ['/', '/services', '/work', ...serviceDocuments.filter(doc => doc.status === 'published').map(doc => doc.path), '/contact', '/privacy'];
 const expectedPrivate = path => /^\/(seo(?:\/|$)|client-preview(?:\/|$)|concepts\/|previews\/)/.test(path);
 const check = (ok, area, detail) => findings.push({ result: ok ? 'pass' : 'fail', area, detail });
 const internal = href => {
