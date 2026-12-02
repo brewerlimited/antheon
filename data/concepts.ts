@@ -125,6 +125,20 @@ export const concepts = [
       "Considered motion adds depth without interrupting the path through the page.",
     ],
   },
+  {
+    slug: "gjl-brickwork",
+    name: "GJL Brickwork",
+    category: "Brickwork & Stonework",
+    summary: "Crafted with care, built to last — with a 3D project builder.",
+    image: "/images/concepts/gjl-brickwork-hero.webp",
+    imageAlt: "GJL Brickwork homepage concept with a cinematic brick extension photograph and the headline Crafted with care. Built to last.",
+    description: "An independent website concept for GJL Brickwork, pairing real project photography and cinematic scroll-led motion with an interactive 3D builder that helps visitors shape a brickwork or stonework project.",
+    decisions: [
+      "Full-screen photography and slow cinematic transitions put the quality of the brickwork first.",
+      "An interactive service wheel and project gallery connect each craft to finished work.",
+      "A Three.js project builder lets visitors model their idea in 3D before they get in touch.",
+    ],
+  },
 ] as const;
 
 export type Concept = (typeof concepts)[number];

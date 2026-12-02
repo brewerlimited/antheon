@@ -56,4 +56,8 @@
     if (event.key === "Escape") notify("antheon-preview-escape");
   });
   window.addEventListener("load", () => notify("antheon-preview-ready"), { once: true });
+  // A fast demo can finish loading before the host page hydrates; answer its ping.
+  window.addEventListener("message", (event) => {
+    if (event.source === parent && event.data?.type === "antheon-preview-ping" && document.readyState === "complete") notify("antheon-preview-ready");
+  });
 })();

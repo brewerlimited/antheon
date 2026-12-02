@@ -34,6 +34,8 @@ export function InteractivePreview({ slug, name }: { slug: string; name: string 
     if (expandButton.current) expandButton.current.hidden = !document.fullscreenEnabled;
     window.addEventListener("message", onMessage);
     document.addEventListener("fullscreenchange", onFullscreenChange);
+    // The sandboxed frame may have loaded before hydration; ask it to report again.
+    frame.current?.contentWindow?.postMessage({ type: "antheon-preview-ping" }, "*");
     return () => {
       window.removeEventListener("message", onMessage);
       document.removeEventListener("fullscreenchange", onFullscreenChange);
